@@ -17,11 +17,11 @@ La jornada estuvo cargada de volatilidad: el tipo de cambio abrió con un salto 
 
 La explicación que dio el mercado no fue local. "El movimiento del tipo de cambio responde sobre todo a una salida generalizada de activos de riesgo a nivel global, debido a dudas sobre la sostenibilidad de las inversiones en IA. El cobre ha sido de los activos más golpeados, porque buena parte de su alza reciente descansaba en esa misma narrativa", escribió el economista jefe de Ebury, Enrique Díaz [1](#ref-1).
 
-El cobre es el canal. El metal cayó 3% el viernes y 9,3% en la semana, y una economía que lo exporta recibe ese movimiento por dos vías al mismo tiempo: menos divisas por el mismo volumen y más costo de financiamiento. En la misma rueda, los mercados accionarios siguieron en rojo y Wall Street caminaba a extender su racha de caídas más larga en años [1](#ref-1)[3](#ref-3). El Nasdaq se hundió más de 5% el viernes y 10% en la semana, su peor racha desde 2020, y el IPSA logró desmarcarse de Nueva York en los últimos tramos [3](#ref-3).
+El cobre es el canal. El metal cayó 3% el viernes y 9,3% en la semana, y una economía que lo exporta recibe ese movimiento por dos vías al mismo tiempo: menos divisas por el mismo volumen y más costo de financiamiento. En la misma rueda, los mercados accionarios siguieron en rojo y Wall Street caminaba a extender su racha de caídas más larga en años [1](#ref-1) [3](#ref-3). El Nasdaq se hundió más de 5% el viernes y 10% en la semana, su peor racha desde 2020, y el IPSA logró desmarcarse de Nueva York en los últimos tramos [3](#ref-3).
 
 ## Dos series que no se deben mezclar al hablar del dólar
 
-El cierre de $1.024,5 es el compilado de puntas vendedoras de Bloomberg que publica Diario Financiero. El dólar observado de $1.017,17 es el del Banco Central, que promedia y publica con su propio calendario [1](#ref-1)[2](#ref-2). La diferencia de casi siete pesos no es un error de nadie: son dos metodologías, y la comparación con el récord de julio de 2022 —los $1.051 de cierre y $1.062 intradía— solo es válida dentro de la primera serie [1](#ref-1).
+El cierre de $1.024,5 es el compilado de puntas vendedoras de Bloomberg que publica Diario Financiero. El dólar observado de $1.017,17 es el del Banco Central, que promedia y publica con su propio calendario [1](#ref-1) [2](#ref-2). La diferencia de casi siete pesos no es un error de nadie: son dos metodologías, y la comparación con el récord de julio de 2022 —los $1.051 de cierre y $1.062 intradía— solo es válida dentro de la primera serie [1](#ref-1).
 
 El resto de los indicadores del lunes acompaña ese cuadro. El Banco Central publicó la UF en $41.391,69, el índice de valor promedio en $42.886,51, el euro en $1.116,54 y el índice de tipo de cambio multilateral en 124,04 [2](#ref-2). Son valores de referencia para contratos y reajustes, y se mueven con la inflación y el tipo de cambio, no con la rueda del día.
 
@@ -29,7 +29,7 @@ Para una empresa que factura en pesos y compra insumos en dólares, el dato rele
 
 ## Magallanes perdió el proyecto que iba a anclar la industria
 
-El fin de semana dejó además la confirmación de un retiro que la industria venía discutiendo. TotalEnergies H2 desistió de H2 Magallanes, el proyecto de hidrógeno y amoníaco verde de US$16.000 millones, y el Servicio de Evaluación Ambiental lo declaró oficialmente desistido [5](#ref-5)[6](#ref-6).
+El fin de semana dejó además la confirmación de un retiro que la industria venía discutiendo. TotalEnergies H2 desistió de H2 Magallanes, el proyecto de hidrógeno y amoníaco verde de US$16.000 millones, y el Servicio de Evaluación Ambiental lo declaró oficialmente desistido [5](#ref-5) [6](#ref-6).
 
 El argumento de la empresa no fue político ni ambiental. El gerente general en Chile, Antoine Liane, escribió al SEA que las condiciones de mercado, la demanda por moléculas verdes y los costos de los equipos hacen que una inversión de esa magnitud "resulte económicamente inviable", y que los costos de producción no son competitivos porque los equipos no bajaron como se preveía [6](#ref-6).
 
