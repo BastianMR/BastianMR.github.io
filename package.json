@@ -13,7 +13,8 @@
     "astro": "astro",
     "format:check": "prettier --check .",
     "format": "prettier --write .",
-    "lint": "eslint ."
+    "lint": "eslint . && node scripts/check-news.mjs",
+    "check:news": "node scripts/check-news.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.0",

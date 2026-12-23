@@ -1,4 +1,4 @@
-﻿---
+---
 title: "El S&P 500 subió 0,5% antes de la decisión de la Fed del miércoles 9"
 description: "El mercado descuenta un alza de 25 puntos base a un rango de 4,00% a 4,25%, con tres probabilidades que no coinciden entre sí."
 pubDatetime: 2026-12-09T12:20:00-03:00

@@ -20,9 +20,13 @@ copy-paste templates, the visibility rules (`draft`, scheduled posts, the privat
 ## Writing conventions
 
 - Site language is Spanish (`es`). Post bodies are written in Spanish.
-- Post frontmatter must match the schema in `src/content.config.ts` (`pubDatetime`, `title`, `description`, `tags`, `timezone`).
+- Post frontmatter must match the schema in `src/content.config.ts`: `news` requires
+  `title`, `description`, `pubDatetime`, `category` and `source { name, url }`; `posts` requires
+  `pubDatetime`, `title`, `description` (`tags` default, `timezone` optional in both).
+- News bodies follow the shape in `odd/guides/publishing.md`; the vault routine that writes them is
+  `Obsidian/97 IA/routines/publish-news.md`.
 - Before finishing a change: run `npm run lint` and `npx prettier --check <changed-file>`.
-- Scheduled posts: `postFilter` hides posts whose `pubDatetime` is in the future, so a "future" date means the post builds its OG image but no HTML page. Use a past/current `pubDatetime` to publish.
+- Scheduled posts: `entryFilter` (`src/utils/entryFilter.ts`) hides entries whose `pubDatetime` is in the future, so a "future" date means the post builds its OG image but no HTML page. Use a past/current `pubDatetime` to publish.
 
 ## Local build on Windows (workaround)
 

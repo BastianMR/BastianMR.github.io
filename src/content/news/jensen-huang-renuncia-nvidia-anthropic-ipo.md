@@ -213,7 +213,7 @@ bonos de vuelta y Nvidia en -13%, la prueba empieza de nuevo.
 
 1. <a id="ref-1"></a>AI Weekly — "AI news for Thursday, November 12, 2026" (Daily AI Espresso, ed.
    Alexis). 12 nov 2026. [aiweekly.co](https://aiweekly.co/ai-news-today/edition/2026-11-12)
-   (accedido 2026-11-12). Usado para: el barrido del día; cifras de AlphaGenome 2 (100 millones de
+   (leída completa). Usado para: el resumen del día; cifras de AlphaGenome 2 (100 millones de
    perfiles, 68 tejidos, 30% vs 16%, 43%); ByteDance y Zhang Yiming; Uforce; Huawei MACaQ; AntiFox;
    Businesses in ChatGPT; y el puntero al paper de Anthropic.
 2. <a id="ref-2"></a>Reuters (vía Yahoo Finance) — "Nvidia board weighs CEO Huang's future as

@@ -346,8 +346,7 @@ un claim y un contrato.
     upvotes a las 7 h) y r/selfhosted "n8n is back?".
     [reddit.com/r/n8n](https://www.reddit.com/r/n8n/comments/1xtcovu/) y
     [reddit.com/r/selfhosted](https://www.reddit.com/r/selfhosted/comments/1xtfbcd/n8n_is_back/)
-    (vistos solo por snippet de buscador, 2026-11-11; Reddit respondió "prove your humanity" a la
-    extracción, no se leyeron los comentarios).
+    (sólo el titular, 11 nov 2026; no se leyeron los comentarios).
 16. <a id="ref-16"></a>Búsqueda dirigida, 2026-11-11: `"n8n Labs" Nod agent launch -site:n8n.io
 -site:community.n8n.io` y `"Nod" n8n site:news.ycombinator.com OR site:reddit.com`, más
     consultas a TechCrunch/VentureBeat/Verge sin resultados sobre Nod. Usado para: el mapa de
@@ -356,5 +355,5 @@ un claim y un contrato.
 17. <a id="ref-17"></a>LinkedIn — Jan Oberhauser, "We created n8n Labs to explore ideas beyond our
     core product…", y post de la cuenta de n8n, ambos del 11 nov 2026.
     [linkedin.com](https://www.linkedin.com/posts/janoberhauser_we-created-n8n-labs-to-explore-ideas-beyond-activity-7526195565752246272-LqWI)
-    (visto por snippet de buscador; la extracción respondió 403). Usado para: la voz del CEO sobre
+    (sólo el titular). Usado para: la voz del CEO sobre
     n8n Labs y la existencia del anuncio de la cuenta corporativa (secundario).

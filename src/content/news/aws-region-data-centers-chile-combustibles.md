@@ -208,6 +208,6 @@ resuelve el segundo, y conviene no confundir el titular del evento con el estado
     [youtube.com](https://www.youtube.com/watch?v=1do2sDz4ZgQ) (accedido 2026-11-11). Usado para:
     cierre del IPSA en 10.597,22 (+0,07%, +7,57 puntos), Entel +5,11% y SQM-B -2,36%. Fuente
     secundaria y única: el nivel del IPSA no se confirmó en una fuente primaria.
-12. <a id="ref-12"></a>SERCOTEC — portada del portal. [sercotec.cl](https://www.sercotec.cl/) (intento
-    de extracción 2026-11-11: la primera vía falló en todas las rutas y la segunda devolvió solo
-    navegación). Usado para: registrar que no hubo convocatoria verificable, no que no exista.
+12. <a id="ref-12"></a>SERCOTEC — portada del portal. [sercotec.cl](https://www.sercotec.cl/) (no se
+    pudo abrir: sin contenido registrado, 11 nov 2026). Usado para: registrar que no hubo
+    convocatoria verificable, no que no exista.

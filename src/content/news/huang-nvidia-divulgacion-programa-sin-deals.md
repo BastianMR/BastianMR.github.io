@@ -244,7 +244,7 @@ US$1,10 por millón es la parte que importa para quien corre agentes todo el dí
 
 1. <a id="ref-1"></a>AI Weekly — "AI news for Saturday, November 14, 2026" (Daily AI Espresso, ed.
    Alexis). 14 nov 2026. [aiweekly.co](https://aiweekly.co/ai-news-today/edition/2026-11-14)
-   (accedido 2026-11-14). Usado para: el barrido del día; la formalización de Kress y Jones; ChatGPT
+   (leída completa). Usado para: el resumen del día; la formalización de Kress y Jones; ChatGPT
    Wallet; la disolución del equipo de robótica de OpenAI; von Plato y Gödel; Apple HomeView; LangChain;
    Mirendil; llama.cpp 1.0.0; la FAA y la herramienta SMART.
 2. <a id="ref-2"></a>AI Weekly — "AI news for Friday, November 13, 2026" (Daily AI Espresso, ed.
